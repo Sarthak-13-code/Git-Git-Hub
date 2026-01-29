@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:200px;
+            height:200px;
+            background-color:lightblue;
+            text-align:center;
+            line-height:200px;
+            font-size:24px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+    <div>hello</div>
+    <button id="btn1">add style</button>
+    <button id="btn2">remove style</button>
+    <script>
+        let div=document.querySelector("div")
+        let btn1=document.querySelector("#btn1")
+        let btn2=document.querySelector("#btn2")
+
+        function addStyle(){
+            div.classList.add('box');
+        }
+        function removeStyle(){
+            div.classList.remove('box');
+        }
+        btn1.addEventListener("click",addStyle)
+        btn2.addEventListener("click",removeStyle)
+    </script>
+</body>
+</html>

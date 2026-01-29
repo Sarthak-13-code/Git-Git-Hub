@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outer{
+            background-color: lightblue;
+            height: 300px;
+            
+        }
+        #middle{
+            background-color: lightgreen;
+            height: 250px;
+            
+        }
+        #inner{
+            background-color: lightcoral;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="middle">
+            <button id="inner">Click Me</button>
+        </div>
+    </div> 
+</body>
+<script>
+    let outer=document.querySelector("#outer");
+    let middle=document.querySelector("#middle");
+    let inner=document.querySelector("#inner");
+
+    // outer.addEventListener("click",function(){
+
+    //     console.log("Outer Div Clicked");
+    // },false);      // false represents bubbling phase, it is by deffault false only
+
+    // middle.addEventListener("click",function(){
+    //     console.log("Middle Div Clicked");
+    // },false);
+
+    // inner.addEventListener("click",function(){
+    //     console.log("Inner Button Clicked");
+    // },false);
+
+    outer.addEventListener("click",function(){
+        event.stopPropagation();
+        alert("Outer Div Clicked");
+    },true);  // true represents capturing phase
+    
+    middle.addEventListener("click",function(){
+        alert("Middle Div Clicked");
+    },true);
+
+    inner.addEventListener("click",function(){
+        alert("Inner Button Clicked");
+    },true);
+</script>
+</html>

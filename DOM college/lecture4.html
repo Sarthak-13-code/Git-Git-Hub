@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box2{
+            width:100px;
+            height:100px;
+            color:red;
+            background-color:yellow;
+            border: 2px solid black;
+        }
+        .box3{
+            width:150px;
+            height:150px;
+            color:blue;
+            background-color:pink;
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body>
+    <div>hello</div>
+    <p>Lorem ipsum dolor sit amet.</p>
+    
+    <script>
+        let box=document.querySelector('div')
+        let para=document.querySelector('p')
+        console.log(box);
+        console.log(para);
+        box.style.width= 100 +"px";
+        box.style.height= 100 +"px";
+        box.style.color="red";
+        box.style.backgroundColor="yellow";
+
+        box.classList.add('box2');
+        box.classList.remove('box3');
+
+
+        // box.classList.add('box2');
+        // para.classList.remove('box3');
+
+
+    </script>
+</body>
+</html>
